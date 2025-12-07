@@ -14,8 +14,8 @@ function checkPin() {
 }
 
 let lastActions = [
-  "$50 waxa ka heshay 252616778899",
-  "$100 waxa ka heshay 252613997788",
+  "$50 waxa ka heshay 252612786733",
+  "$100 waxa ka heshay 252612673378",
   "$0.75 waxa ka heshay 252612554433",
 ];
 
@@ -69,7 +69,7 @@ if (loginShortcut === shortcut) {
             );
           } else console.log("Haraaga kuguma filna");
         }
-      }else{
+      } else {
         console.log("fadlan doro number sax ah");
       }
 
@@ -87,7 +87,7 @@ if (loginShortcut === shortcut) {
         else if (n === "2") console.log(lastActions[1]);
       } else if (warbixin === "3") {
         printLastActions();
-      }else{
+      } else {
         console.log("fadlan doro number sax ah");
       }
 
@@ -106,24 +106,23 @@ if (loginShortcut === shortcut) {
         let lang = prompt("Dooro luuqada \n1. Somali \n2. English");
         if (lang === "1" || lang === "2") console.log("Luuqada waa la bedelay");
       } else if (maareynta === "3") {
-        let wrong = prompt("Number-ka khaldan");
-        let correct = prompt("Number-kii saxda ahaa");
+        let wrong = Number(prompt("Number-ka khaldan"));
+        let correct = Number(prompt("Number-kii saxda ahaa"));
         let confirm = prompt("Hubtaa? \n1. Haa \n2. Maya");
         if (confirm === "1") {
-          if (wrong === correct) console.log("Dhaqdhaqaaqa waa la xiray");
-          else console.log("Lambarku isma lahan!");
+          if (wrong !== correct) console.log("Dhaqdhaqaaqa waa la xiray");
+          else console.log("Dhaqdhaqaaqan ma ahan mid jiro!");
         } else {
           console.log("Mahadsanid!");
         }
-      }else{
+      } else {
         console.log("fadlan doro number sax ah");
       }
-    }else if (doorasho==="5") {
-      
-    }else{
-        console.log("fadlan doro number sax ah");
+    } else if (doorasho === "5") {
+      console.log("Mahadsanid!");
+    } else {
+      console.log("fadlan doro number sax ah");
     }
-
   }
   console.log("Waxa Programkan qoray ABDI-RASHID");
 } else {
